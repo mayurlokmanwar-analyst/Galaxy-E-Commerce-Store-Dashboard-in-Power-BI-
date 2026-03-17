@@ -43,7 +43,7 @@ This dashboard serves as the strategic command center for the Galaxy Store ecosy
 *Comprehensive overview of regional dominance and operational logistics.*
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/mayurlokmanwar-analyst/Galaxy-E-commerce-Dashboard-in-Power-BI/main/Galaxy%20E-commerce%20Dashboard.png" alt="Galaxy E-commerce Dashboard Preview" width="900" style="border-radius: 10px; border: 2px solid #1b263b;">
+  <img src="https://raw.githubusercontent.com/mayurlokmanwar-analyst/Galaxy-E-Commerce-Store-Dashboard-in-Power-BI-/main/Galaxy%20E-commerce%20Dashboard.png" alt="Galaxy E-commerce Dashboard Preview" width="900" style="border-radius: 10px; border: 2px solid #1b263b;">
 </div>
 
 ---
